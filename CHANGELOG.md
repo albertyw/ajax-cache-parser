@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3 (2026-11-02)
+
+ - Update dependencies
+
+
 ## 1.2.2 (2026-04-07)
 
  - Update dependencies

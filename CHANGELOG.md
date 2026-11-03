@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.2.4 (2026-11-03)
+
+ - Publish only the library and docs to npm
+
+
 ## 1.2.3 (2026-11-02)
 
  - Update dependencies
+ - Never released to npm
 
 
 ## 1.2.2 (2026-04-07)
